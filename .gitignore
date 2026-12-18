@@ -1,0 +1,4 @@
+.freebuff/
+.vscode/
+.vercel/
+node_modules/
